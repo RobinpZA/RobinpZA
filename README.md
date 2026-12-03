@@ -68,6 +68,7 @@ Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisua
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/A3D56334E3282D32?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/AZ--305-Azure%20Solutions%20Architect-0078D4?style=for-the-badge&logo=microsoftazure" alt="AZ-305 Azure Solutions Architect" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/CE0357A971ED88?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/MS--102-M365%20Administrator%20Expert-6264A7?style=for-the-badge&logo=microsoft" alt="MS-102 M365 Administrator Expert" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/6A4DFE63025B93B3?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/SC--200-Security%20Operations%20Analyst-68217A?style=for-the-badge&logo=microsoft" alt="SC-200 Security Operations Analyst" /></a>
+   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/6A4DFE63025B93B3?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/SC--401-Information%20Security%20Administrator-68217A?style=for-the-badge&logo=microsoft" alt="SC-200 Information Security Administrator" /></a>
 </p>
 
 ## 📊 GitHub Stats
