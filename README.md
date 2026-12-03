@@ -74,18 +74,15 @@ Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisua
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/RobinpZA">
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=RobinpZA&cache_seconds=7200&theme=gruvbox&border_radius=10" alt="RobinpZA's GitHub Stats" />
-  </a>
+  <img height="180" src="./profile-summary-card-output/gruvbox/3-stats.svg" alt="RobinpZA's GitHub Stats" />
   <img height="180" src="https://streak-stats.demolab.com/?user=RobinpZA&theme=gruvbox&hide_border=true&cache_seconds=86400" alt="RobinpZA's GitHub Streak" />
 </p>
 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <a href="https://github.com/RobinpZA">
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RobinpZA&langs_count=8&layout=compact&theme=gruvbox&border_radius=10" alt="Top Languages" />
-  </a>
+  <img height="180" src="./profile-summary-card-output/gruvbox/1-repos-per-language.svg" alt="Repos per language" />
+  <img height="180" src="./profile-summary-card-output/gruvbox/2-most-commit-language.svg" alt="Most committed languages" />
 </p>
 
 ## 🔗 Connect with Me
