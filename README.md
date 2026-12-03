@@ -4,6 +4,7 @@
 
 Senior Solutions Architect building Microsoft 365 and Azure tooling — mostly PowerShell 7 modules with browser portals bolted on, because I got tired of clicking through admin centres.
 
+- 🌐 All my side projects live at **[sidequests.tech](https://sidequests.tech)**
 - 🔭 Currently building **[M365 Change Radar](https://m365updates.sidequests.tech)**, **[Constellate](https://constellate.sidequests.tech)** and **[CA Policy Atlas](https://atlas.sidequests.tech)**
 - 🧰 PowerShell 7 · Microsoft Graph · Azure · Bicep · vanilla JS
 - 🇿🇦 Based in South Africa
@@ -58,6 +59,7 @@ Learn, compare and check Entra Conditional Access policies as flow graphs, side 
 | [CA-BaselineAuditor](https://github.com/RobinpZA/CA-BaselineAuditor) | Compares Conditional Access policies against published baselines |
 | [M365LicenseOptimizer](https://github.com/RobinpZA/M365LicenseOptimizer) | Audits M365 licensing costs and surfaces wasted spend |
 | [M365UserOffboarding](https://github.com/RobinpZA/M365UserOffboarding) | Simplifies user offboarding tasks across M365 |
+| [TeamsVoiceManager](https://github.com/RobinpZA/TeamsVoiceManager) | PowerShell module with a browser portal for end-to-end Teams Voice (Direct Routing) provisioning |
 
 Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisualizer](https://github.com/RobinpZA/TeamsVoiceVisualizer)
 
@@ -68,7 +70,7 @@ Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisua
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/A3D56334E3282D32?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/AZ--305-Azure%20Solutions%20Architect-0078D4?style=for-the-badge&logo=microsoftazure" alt="AZ-305 Azure Solutions Architect" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/CE0357A971ED88?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/MS--102-M365%20Administrator%20Expert-6264A7?style=for-the-badge&logo=microsoft" alt="MS-102 M365 Administrator Expert" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/6A4DFE63025B93B3?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/SC--200-Security%20Operations%20Analyst-68217A?style=for-the-badge&logo=microsoft" alt="SC-200 Security Operations Analyst" /></a>
-   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/6A4DFE63025B93B3?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/SC--401-Information%20Security%20Administrator-68217A?style=for-the-badge&logo=microsoft" alt="SC-200 Information Security Administrator" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/D7674CABF316EA57?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/SC--401-Information%20Security%20Administrator-B4009E?style=for-the-badge&logo=microsoft" alt="SC-401 Information Security Administrator" /></a>
 </p>
 
 ## 📊 GitHub Stats
@@ -88,10 +90,7 @@ Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisua
 ## 🔗 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/robinpza">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:pieterse.robin@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
+  <a href="https://sidequests.tech"><img src="https://img.shields.io/badge/sidequests.tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="sidequests.tech" /></a>
+  <a href="https://www.linkedin.com/in/robinpza"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pieterse.robin@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
