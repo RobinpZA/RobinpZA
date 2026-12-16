@@ -66,6 +66,7 @@ Also: [CA-Reporter](https://github.com/RobinpZA/CA-Reporter) · [TeamsVoiceVisua
 ## 🏅 Microsoft Certifications
 
 <p>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/E1A227AF7590B6D4?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/AB--620-AI%20Agent%20Builder-0F6CBD?style=for-the-badge&logo=microsoft" alt="AB-620 AI Agent Builder" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/4F570423D81CCE11?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/AZ--104-Azure%20Administrator-0078D4?style=for-the-badge&logo=microsoftazure" alt="AZ-104 Azure Administrator" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/A3D56334E3282D32?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/AZ--305-Azure%20Solutions%20Architect-0078D4?style=for-the-badge&logo=microsoftazure" alt="AZ-305 Azure Solutions Architect" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobinPieterse-9551/CE0357A971ED88?sharingId=A114F9E56E8CA8A9"><img src="https://img.shields.io/badge/MS--102-M365%20Administrator%20Expert-6264A7?style=for-the-badge&logo=microsoft" alt="MS-102 M365 Administrator Expert" /></a>
